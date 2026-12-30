@@ -1,3 +1,5 @@
-# Hi, I'm Ritesh Kumar Kushwaha
+<div align="center">
 
-Full Stack Developer.
+<img src="./neofetch-v3.svg" width="100%" alt="Ritesh Kumar Kushwaha — Neofetch Terminal Profile" />
+
+</div>
